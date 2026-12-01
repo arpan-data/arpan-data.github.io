@@ -1,0 +1,3 @@
+ARPAN DAS — PORTFOLIO
+Open index.html after extracting the ZIP. Keep assets, style.css and script.js together.
+Publish: create a public GitHub repository named arpan-data.github.io, upload the contents of this folder (not the enclosing folder), then enable Pages in Settings > Pages, deploy from main / root. Review public email, photos and resume before publishing. Phone number was redacted from the website resume. Project links come from the supplied resume and have not been checked live. Project galleries are screenshots, not live Power BI embeds. Guided projects are labeled as such. Independent mill project is marked in progress. No external libraries required.
