@@ -79,7 +79,7 @@
       "metric": "204.5%",
       "metricLabel": "FY2021 year-over-year sales growth",
       "image": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-excel-business-analysis/main/screenshots/clean/00-executive-summary.svg",
-      "imageAlt": "Gold and white executive portfolio summary of AtliQ Excel case study",
+      "imageAlt": "Forest green and ivory executive portfolio summary of AtliQ Excel case study",
       "finding": "FY2021 sales reached $598.9M, yet gross margin declined to 36.4% and target achievement was 91.6%. The top ten customers accounted for 51.9% of sales.",
       "recommendation": "Investigate margin drivers, prioritize USA and India target gaps, and monitor customer concentration.",
       "method": "Seven original Excel reports using Power Query, Power Pivot, DAX and PivotTables, with customer concentration and strategic growth analysis. Original report conventions are documented in the README.",
@@ -90,6 +90,10 @@
       ],
       "repository": "https://github.com/arpan-data/atliq-hardware-excel-business-analysis",
       "outputs": [
+        {
+          "label": "Original Excel workbook screenshot",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-excel-business-analysis/main/screenshots/Screenshot%20p%26l%20by%20fiscal%20year.png"
+        },
         {
           "label": "Annual P&L",
           "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-excel-business-analysis/main/screenshots/clean/01-annual-pl.svg"
@@ -120,7 +124,11 @@
         }
       ],
       "imageCaption": "Portfolio summary graphic",
-      "writeup": "https://github.com/arpan-data/atliq-hardware-excel-business-analysis#04--report-library"
+      "writeup": "https://github.com/arpan-data/atliq-hardware-excel-business-analysis#04--report-library",
+      "originalEvidence": {
+        "label": "Original Excel workbook screenshot",
+        "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-excel-business-analysis/main/screenshots/Screenshot%20p%26l%20by%20fiscal%20year.png"
+      }
     },
     {
       "id": "case-03",
@@ -144,6 +152,10 @@
       ],
       "repository": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis",
       "outputs": [
+        {
+          "label": "Original MySQL result grid",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-sql-business-analysis/main/01_SQL_Business_Reports/09_Top_3_Products_By_Division/output.png.png"
+        },
         {
           "label": "Pareto SQL",
           "url": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis/blob/main/01_SQL_Business_Reports/12_Pareto_Customer_Revenue_Analysis/query.sql.sql"
@@ -171,7 +183,11 @@
       ],
       "imageCaption": "Visualized from original SQL results",
       "writeup": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis#04--report-library",
-      "writeupLabel": "All 15 reports"
+      "writeupLabel": "All 15 reports",
+      "originalEvidence": {
+        "label": "Original MySQL result grid",
+        "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-sql-business-analysis/main/01_SQL_Business_Reports/09_Top_3_Products_By_Division/output.png.png"
+      }
     },
     {
       "id": "case-04",
@@ -186,7 +202,7 @@
       "image": "https://raw.githubusercontent.com/arpan-data/AtliQ-Hospitality-Python-Analysis/main/assets/01-hospitality-executive.svg",
       "imageAlt": "Hospitality executive summary showing realized revenue, booking volume, occupancy gap, cancellations and city revenue",
       "finding": "Across 134,590 booking records, realized revenue reached ₹170.88 crore. Weekend occupancy was 73.58% versus 51.34% on weekdays.",
-      "recommendation": "Test weekday corporate packages across comparable properties and monitor occupancy, room rates and realized revenue.",
+      "recommendation": "Test weekday corporate packages. A 10-point gain in the booking occupancy proxy implies about ₹20.83 crore in additional realized revenue under unchanged booking economics; sensitivity only.",
       "method": "Integrated booking and capacity data with hotel, room and calendar dimensions. Used pandas for validation, weighted occupancy, revenue and cancellation analysis; original notebook outputs and limitations are documented.",
       "tools": [
         "Python",
@@ -195,6 +211,10 @@
       ],
       "repository": "https://github.com/arpan-data/AtliQ-Hospitality-Python-Analysis",
       "outputs": [
+        {
+          "label": "Revenue scenario methodology",
+          "url": "https://github.com/arpan-data/AtliQ-Hospitality-Python-Analysis/blob/main/docs/decision-lab.md"
+        },
         {
           "label": "Revenue & channel evidence",
           "url": "https://raw.githubusercontent.com/arpan-data/AtliQ-Hospitality-Python-Analysis/main/assets/02-revenue-channel-evidence.svg"
@@ -277,5 +297,5 @@
       "description": "NSHM Knowledge Campus, Durgapur · Lateral entry."
     }
   ],
-  "dataNote": "Data note: FY2021 Power BI and SQL net sales agree within rounding ($823.85M vs $823.84M). Excel reports $598.9M across 23 markets; SQL covers 27, including $3.17M in four additional markets. The remaining difference requires source-model reconciliation."
+  "dataNote": "FY2021 source audit: Excel imports precomputed net sales and uses Sep 2020–Aug 2021. SQL calculates net sales after pre- and post-invoice deductions; Power BI and SQL agree within rounding. Of the $224.94M Excel–SQL gap, $221.77M remains unexplained after the four extra markets. Treat these as separate model results until reconciled."
 }
