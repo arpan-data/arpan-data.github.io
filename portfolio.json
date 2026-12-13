@@ -130,13 +130,13 @@
       "kind": "Guided case study",
       "featured": false,
       "question": "Which markets, customers and products drive revenue, and how concentrated is that revenue?",
-      "metric": "823.85M",
-      "metricLabel": "FY2021 net sales · saved SQL output",
+      "metric": "15",
+      "metricLabel": "Business SQL reports · MySQL 8+",
       "image": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-sql-business-analysis/main/assets/01-executive-summary.svg",
       "imageAlt": "SQL case study executive summary with FY2021 sales, top markets and customer rankings",
-      "finding": "India led sales at 210.67M. Amazon contributed 13.23% of revenue, and 32 of 74 customer names accounted for 79.43%.",
+      "finding": "FY2021 net sales reached 823.85M. India led at 210.67M; 32 of 74 customer names contributed 79.43% of revenue.",
       "recommendation": "Investigate market growth drivers, protect core accounts and assess product economics.",
-      "method": "15 MySQL reports using CTEs, window functions, reusable sales views and parameterized procedures. Results are based on saved CSVs; static review and execution limitations are documented.",
+      "method": "CTEs, DENSE_RANK, LAG, cumulative window functions, reusable views and parameterized procedures. Explore original SQL and saved CSV evidence; database execution limitations are documented.",
       "tools": [
         "MySQL",
         "CTEs",
@@ -144,6 +144,18 @@
       ],
       "repository": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis",
       "outputs": [
+        {
+          "label": "Pareto SQL",
+          "url": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis/blob/main/01_SQL_Business_Reports/12_Pareto_Customer_Revenue_Analysis/query.sql.sql"
+        },
+        {
+          "label": "Pareto CSV",
+          "url": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis/blob/main/01_SQL_Business_Reports/12_Pareto_Customer_Revenue_Analysis/12_Pareto_Customer_Revenue_Analysis_Report.csv"
+        },
+        {
+          "label": "Product profitability SQL",
+          "url": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis/blob/main/01_SQL_Business_Reports/15_Product_Profitability_Analysis/query.sql.sql"
+        },
         {
           "label": "SQL data lineage",
           "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-sql-business-analysis/main/assets/02-sql-lineage.svg"
@@ -153,15 +165,13 @@
           "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-sql-business-analysis/main/assets/03-query-evidence.svg"
         },
         {
-          "label": "15 SQL reports",
-          "url": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis#04--report-library"
-        },
-        {
           "label": "SQL review",
           "url": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis/blob/main/docs/sql-review.md"
         }
       ],
-      "imageCaption": "Portfolio summary graphic"
+      "imageCaption": "Visualized from original SQL results",
+      "writeup": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis#04--report-library",
+      "writeupLabel": "All 15 reports"
     },
     {
       "id": "case-04",
