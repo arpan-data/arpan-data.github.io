@@ -125,18 +125,18 @@
     {
       "id": "case-03",
       "category": "SQL",
-      "title": "Hardware business analysis",
+      "title": "SQL business intelligence",
       "domain": "Hardware · Customer & market intelligence",
       "kind": "Guided case study",
       "featured": false,
-      "question": "How concentrated is revenue across customers and markets?",
-      "metric": "$109.03M",
-      "metricLabel": "Amazon net sales, FY2021",
-      "image": "assets/p2-0.webp",
-      "imageAlt": "SQL output ranking five markets by net sales",
-      "finding": "India led the market ranking at $210.67M; Amazon represented 13.23% of total net sales.",
-      "recommendation": "Monitor customer concentration by market before establishing diversification targets.",
-      "method": "Produced 15 business reports with MySQL, CTEs, window functions and views for sales, customers, products and markets.",
+      "question": "Which markets, customers and products drive revenue, and how concentrated is that revenue?",
+      "metric": "823.85M",
+      "metricLabel": "FY2021 net sales · saved SQL output",
+      "image": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-sql-business-analysis/main/assets/01-executive-summary.svg",
+      "imageAlt": "SQL case study executive summary with FY2021 sales, top markets and customer rankings",
+      "finding": "India led sales at 210.67M. Amazon contributed 13.23% of revenue, and 32 of 74 customer names accounted for 79.43%.",
+      "recommendation": "Investigate market growth drivers, protect core accounts and assess product economics.",
+      "method": "15 MySQL reports using CTEs, window functions, reusable sales views and parameterized procedures. Results are based on saved CSVs; static review and execution limitations are documented.",
       "tools": [
         "MySQL",
         "CTEs",
@@ -145,18 +145,23 @@
       "repository": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis",
       "outputs": [
         {
-          "label": "Output 2",
-          "url": "assets/p2-1.webp"
+          "label": "SQL data lineage",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-sql-business-analysis/main/assets/02-sql-lineage.svg"
         },
         {
-          "label": "Output 3",
-          "url": "assets/p2-2.webp"
+          "label": "Trend & Pareto evidence",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-sql-business-analysis/main/assets/03-query-evidence.svg"
         },
         {
-          "label": "Output 4",
-          "url": "assets/p2-3.webp"
+          "label": "15 SQL reports",
+          "url": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis#04--report-library"
+        },
+        {
+          "label": "SQL review",
+          "url": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis/blob/main/docs/sql-review.md"
         }
-      ]
+      ],
+      "imageCaption": "Portfolio summary graphic"
     },
     {
       "id": "case-04",
