@@ -176,42 +176,45 @@
     {
       "id": "case-04",
       "category": "Python",
-      "title": "Hospitality analytics",
+      "title": "Hospitality demand & revenue analytics",
       "domain": "Hospitality · Demand & revenue",
       "kind": "Guided case study",
       "featured": false,
-      "question": "What explains the occupancy gap between weekdays and weekends?",
+      "question": "Where can hotel management improve weekday demand and revenue realization?",
       "metric": "22.24 pp",
       "metricLabel": "Weekend vs weekday occupancy gap",
-      "image": "assets/p3-0.webp",
-      "imageAlt": "Chart of weekday and weekend hotel occupancy",
-      "finding": "Weekend occupancy was 73.58% versus 51.34% on weekdays. Mumbai generated ₹66.86 crore in realized revenue.",
-      "recommendation": "Test weekday corporate packages against a control period and monitor room rates, occupancy and realized revenue.",
-      "method": "Cleaned and explored 134K+ hotel bookings from four Indian cities, May–July 2022, using Pandas and visualizations.",
+      "image": "https://raw.githubusercontent.com/arpan-data/AtliQ-Hospitality-Python-Analysis/main/assets/01-hospitality-executive.svg",
+      "imageAlt": "Hospitality executive summary showing realized revenue, booking volume, occupancy gap, cancellations and city revenue",
+      "finding": "Across 134,590 booking records, realized revenue reached ₹170.88 crore. Weekend occupancy was 73.58% versus 51.34% on weekdays.",
+      "recommendation": "Test weekday corporate packages across comparable properties and monitor occupancy, room rates and realized revenue.",
+      "method": "Integrated booking and capacity data with hotel, room and calendar dimensions. Used pandas for validation, weighted occupancy, revenue and cancellation analysis; original notebook outputs and limitations are documented.",
       "tools": [
+        "Python",
         "Pandas",
-        "Matplotlib",
-        "EDA"
+        "Matplotlib"
       ],
       "repository": "https://github.com/arpan-data/AtliQ-Hospitality-Python-Analysis",
       "outputs": [
         {
-          "label": "Output 2",
-          "url": "assets/p3-1.webp"
+          "label": "Revenue & channel evidence",
+          "url": "https://raw.githubusercontent.com/arpan-data/AtliQ-Hospitality-Python-Analysis/main/assets/02-revenue-channel-evidence.svg"
         },
         {
-          "label": "Output 3",
-          "url": "assets/p3-2.webp"
+          "label": "Original occupancy chart",
+          "url": "https://github.com/arpan-data/AtliQ-Hospitality-Python-Analysis/blob/main/images/weekday_vs_weekend.png.png"
         },
         {
-          "label": "Output 4",
-          "url": "assets/p3-3.webp"
+          "label": "Analysis review",
+          "url": "https://github.com/arpan-data/AtliQ-Hospitality-Python-Analysis/blob/main/docs/analysis-review.md"
         },
         {
-          "label": "Output 5",
-          "url": "assets/p3-4.webp"
+          "label": "Source datasets",
+          "url": "https://github.com/arpan-data/AtliQ-Hospitality-Python-Analysis/tree/main/datasets"
         }
-      ]
+      ],
+      "imageCaption": "Visualized from saved notebook results",
+      "writeup": "https://github.com/arpan-data/AtliQ-Hospitality-Python-Analysis/blob/main/AtliQ_Hospitality_Analysis.ipynb.ipynb",
+      "writeupLabel": "Open notebook"
     }
   ],
   "proof": [
