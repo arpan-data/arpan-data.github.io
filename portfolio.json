@@ -71,18 +71,18 @@
     {
       "id": "case-02",
       "category": "Excel",
-      "title": "Sales & financial analytics",
+      "title": "Commercial & financial intelligence",
       "domain": "Hardware · Commercial performance",
       "kind": "Guided case study",
       "featured": false,
-      "question": "Which markets and customers drive growth, and where are targets missed?",
+      "question": "How can management sustain growth while protecting gross margin and closing market target gaps?",
       "metric": "204.5%",
       "metricLabel": "FY2021 year-over-year sales growth",
-      "image": "assets/p1-0.webp",
-      "imageAlt": "Fiscal-year profit and loss report",
-      "finding": "Net sales reached $598.9M, but gross margin fell from 37.3% to 36.4%. Sales were approximately 8.4% below the implied target.",
-      "recommendation": "Prioritize markets by absolute target shortfall and examine cost growth alongside margin changes.",
-      "method": "Created fiscal-year P&L, customer performance and market target variance reports with Power Query, Power Pivot and PivotTables.",
+      "image": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-excel-business-analysis/main/screenshots/clean/00-executive-summary.svg",
+      "imageAlt": "Gold and white executive portfolio summary of AtliQ Excel case study",
+      "finding": "FY2021 sales reached $598.9M, yet gross margin declined to 36.4% and target achievement was 91.6%. The top ten customers accounted for 51.9% of sales.",
+      "recommendation": "Investigate margin drivers, prioritize USA and India target gaps, and monitor customer concentration.",
+      "method": "Seven original Excel reports using Power Query, Power Pivot, DAX and PivotTables, with customer concentration and strategic growth analysis. Original report conventions are documented in the README.",
       "tools": [
         "Power Pivot",
         "Power Query",
@@ -91,18 +91,36 @@
       "repository": "https://github.com/arpan-data/atliq-hardware-excel-business-analysis",
       "outputs": [
         {
-          "label": "Output 2",
-          "url": "assets/p1-1.webp"
+          "label": "Annual P&L",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-excel-business-analysis/main/screenshots/clean/01-annual-pl.svg"
         },
         {
-          "label": "Output 3",
-          "url": "assets/p1-2.webp"
+          "label": "Monthly P&L",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-excel-business-analysis/main/screenshots/clean/02-monthly-pl.svg"
         },
         {
-          "label": "Output 4",
-          "url": "assets/p1-3.webp"
+          "label": "Market vs target",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-excel-business-analysis/main/screenshots/clean/03-market-target.svg"
+        },
+        {
+          "label": "Customer sales",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-excel-business-analysis/main/screenshots/clean/04-customer-sales.svg"
+        },
+        {
+          "label": "Market P&L",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-hardware-excel-business-analysis/main/screenshots/clean/05-market-pl.svg"
+        },
+        {
+          "label": "Revenue concentration PDF",
+          "url": "https://github.com/arpan-data/atliq-hardware-excel-business-analysis/blob/main/reports/Revenue%20Concentration%20analysis.pdf"
+        },
+        {
+          "label": "Customer growth PDF",
+          "url": "https://github.com/arpan-data/atliq-hardware-excel-business-analysis/blob/main/reports/Customer%20Growth%20analysis%202020-21.pdf"
         }
-      ]
+      ],
+      "imageCaption": "Portfolio summary graphic",
+      "writeup": "https://github.com/arpan-data/atliq-hardware-excel-business-analysis#04--report-library"
     },
     {
       "id": "case-03",
