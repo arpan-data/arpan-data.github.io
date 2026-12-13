@@ -27,11 +27,11 @@
       "kind": "Guided case study",
       "featured": true,
       "question": "Where is revenue growth translating into profit?",
-      "metric": "80.21%",
-      "metricLabel": "FY2021 forecast accuracy",
-      "image": "assets/p0-0.webp",
+      "metric": "81.17%",
+      "metricLabel": "FY2022 Est. forecast accuracy",
+      "image": "https://raw.githubusercontent.com/arpan-data/atliq-business-insights-360-powerbi/main/screenshots/06-executive.webp",
       "imageAlt": "Executive dashboard showing revenue, profitability and forecast accuracy",
-      "finding": "Gross margin reached 36.5% while net profit margin was −6.63%. Positive gross margin alone did not guarantee profitability.",
+      "finding": "FY2022 estimated net sales reached $3.74bn and gross margin 38.1%, yet net profit margin was −13.98%. Revenue growth alone did not guarantee profitability.",
       "recommendation": "Investigate operating expenses by market and product; compare forecast errors with inventory risk.",
       "method": "Built five business views using Power Query, a star schema and DAX measures for finance, sales, marketing, supply chain and executive reporting.",
       "tools": [
@@ -43,20 +43,28 @@
       "demo": "https://app.powerbi.com/view?r=eyJrIjoiNmExYjkxZWMtOTc2Ni00ODc3LTk1N2EtMTEwYjI4M2Q3NGM1IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=9a1701e9cb4e644b4c7f",
       "outputs": [
         {
-          "label": "Output 2",
-          "url": "assets/p0-1.webp"
+          "label": "Home View",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-business-insights-360-powerbi/main/screenshots/01-home.webp"
         },
         {
-          "label": "Output 3",
-          "url": "assets/p0-2.webp"
+          "label": "Finance View",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-business-insights-360-powerbi/main/screenshots/02-finance.webp"
         },
         {
-          "label": "Output 4",
-          "url": "assets/p0-3.webp"
+          "label": "Sales View",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-business-insights-360-powerbi/main/screenshots/03-sales.webp"
         },
         {
-          "label": "Output 5",
-          "url": "assets/p0-4.webp"
+          "label": "Marketing View",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-business-insights-360-powerbi/main/screenshots/04-marketing.webp"
+        },
+        {
+          "label": "Supply Chain View",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-business-insights-360-powerbi/main/screenshots/05-supply-chain.webp"
+        },
+        {
+          "label": "Executive View",
+          "url": "https://raw.githubusercontent.com/arpan-data/atliq-business-insights-360-powerbi/main/screenshots/06-executive.webp"
         }
       ]
     },
