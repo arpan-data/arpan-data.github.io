@@ -68,6 +68,15 @@ header{background:var(--header)}.skip:focus{background:var(--paper)}.nav-actions
 @media(max-width:690px){.identity-hero{grid-template-columns:minmax(0,1fr);gap:23px;padding-block:23px 24px}.identity-hero .hero-copy{padding:0}.identity-hero h1{font-size:clamp(44px,11vw,68px)}.portrait-panel{justify-self:start;max-width:100%;padding:12px}.portrait-panel .board-top img{height:clamp(270px,80vw,390px);object-position:center 28%}.portrait-panel .board-top strong{font-size:24px}.insight-strip{grid-template-columns:minmax(0,1fr);gap:14px;padding:19px}.insight-strip .board-bottom{border-left:0;border-top:1px solid #78928380;padding:14px 0 0;display:flex;align-items:end;justify-content:space-between;gap:10px}.insight-strip .board-bottom a{text-align:right;margin:0;max-width:135px}.hero-social{margin-top:16px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
+
+<style id="about-layout-fix">
+#about .about{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:start;gap:32px}
+#about .about-left{min-width:0;padding:18px;overflow:hidden}
+#about .about-left img{display:block;width:100%;height:clamp(220px,25vw,310px);max-height:310px;aspect-ratio:auto;object-fit:cover;object-position:center 35%;border-radius:10px}
+#about .about-left h3{font-size:25px;margin:16px 0 10px}
+#about .about-left p{font-size:14px;line-height:1.6}
+@media(max-width:690px){#about .about{grid-template-columns:minmax(0,1fr);gap:24px}#about .about-left img{height:clamp(220px,65vw,300px)}}
+</style>
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#main"><span class="mark">AD</span> Arpan Das</a><div class="navlinks"><a href="#work">Work</a><a href="#lab">Lab</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></div><div class="nav-actions"><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" title="Switch theme"><span id="theme-icon" aria-hidden="true">☀</span><span id="theme-label">Light</span></button><a class="pill" href="assets/resume.pdf" target="_blank" rel="noopener">Résumé ↗</a></div></nav></header>
