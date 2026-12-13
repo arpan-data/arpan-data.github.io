@@ -1,0 +1,237 @@
+{
+  "profile": {
+    "name": "Arpan Das",
+    "role": "Data Analytics & Business Intelligence",
+    "availability": "Available for data analytics & BI roles",
+    "intro": "I turn business questions into structured analysis and actionable insights. Grounded in manufacturing operations, I build analytical solutions with SQL, Power BI, Excel and Python.",
+    "location": "India · Open to relocation and remote opportunities",
+    "portrait": "assets/portrait.webp",
+    "aboutPhoto": "assets/about.webp",
+    "resume": "assets/resume.pdf",
+    "github": "https://github.com/arpan-data",
+    "linkedin": "https://www.linkedin.com/in/arpan-das-785799379",
+    "email": "arpandata.ai@gmail.com",
+    "aboutTitle": "I started on the operations floor.",
+    "about": [
+      "Production supervision taught me that a metric only matters when it helps someone understand performance and take action.",
+      "Now I combine that perspective with practical analytics work and an interest in financial markets."
+    ],
+    "contact": "Open to Data Analyst, Business Intelligence, MIS/Reporting and Operations Analyst roles. Let’s discuss how I can contribute to your team."
+  },
+  "projects": [
+    {
+      "id": "case-01",
+      "category": "Power BI",
+      "title": "Business Insights 360",
+      "domain": "Hardware · Executive intelligence",
+      "kind": "Guided case study",
+      "featured": true,
+      "question": "Where is revenue growth translating into profit?",
+      "metric": "80.21%",
+      "metricLabel": "FY2021 forecast accuracy",
+      "image": "assets/p0-0.webp",
+      "imageAlt": "Executive dashboard showing revenue, profitability and forecast accuracy",
+      "finding": "Gross margin reached 36.5% while net profit margin was −6.63%. Positive gross margin alone did not guarantee profitability.",
+      "recommendation": "Investigate operating expenses by market and product; compare forecast errors with inventory risk.",
+      "method": "Built five business views using Power Query, a star schema and DAX measures for finance, sales, marketing, supply chain and executive reporting.",
+      "tools": [
+        "Power Query",
+        "DAX",
+        "Data modeling"
+      ],
+      "repository": "https://github.com/arpan-data/atliq-business-insights-360-powerbi",
+      "demo": "https://app.powerbi.com/view?r=eyJrIjoiMTY3NzY4NDItMmFhYi00MzZlLTkwNjYtMGNkOGY4ZjBkOTlhIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9",
+      "outputs": [
+        {
+          "label": "Output 2",
+          "url": "assets/p0-1.webp"
+        },
+        {
+          "label": "Output 3",
+          "url": "assets/p0-2.webp"
+        },
+        {
+          "label": "Output 4",
+          "url": "assets/p0-3.webp"
+        },
+        {
+          "label": "Output 5",
+          "url": "assets/p0-4.webp"
+        }
+      ]
+    },
+    {
+      "id": "case-02",
+      "category": "Excel",
+      "title": "Sales & financial analytics",
+      "domain": "Hardware · Commercial performance",
+      "kind": "Guided case study",
+      "featured": false,
+      "question": "Which markets and customers drive growth, and where are targets missed?",
+      "metric": "204.5%",
+      "metricLabel": "FY2021 year-over-year sales growth",
+      "image": "assets/p1-0.webp",
+      "imageAlt": "Fiscal-year profit and loss report",
+      "finding": "Net sales reached $598.9M, but gross margin fell from 37.3% to 36.4%. Sales were approximately 8.4% below the implied target.",
+      "recommendation": "Prioritize markets by absolute target shortfall and examine cost growth alongside margin changes.",
+      "method": "Created fiscal-year P&L, customer performance and market target variance reports with Power Query, Power Pivot and PivotTables.",
+      "tools": [
+        "Power Pivot",
+        "Power Query",
+        "Excel"
+      ],
+      "repository": "https://github.com/arpan-data/atliq-hardware-excel-business-analysis",
+      "outputs": [
+        {
+          "label": "Output 2",
+          "url": "assets/p1-1.webp"
+        },
+        {
+          "label": "Output 3",
+          "url": "assets/p1-2.webp"
+        },
+        {
+          "label": "Output 4",
+          "url": "assets/p1-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "case-03",
+      "category": "SQL",
+      "title": "Hardware business analysis",
+      "domain": "Hardware · Customer & market intelligence",
+      "kind": "Guided case study",
+      "featured": false,
+      "question": "How concentrated is revenue across customers and markets?",
+      "metric": "$109.03M",
+      "metricLabel": "Amazon net sales, FY2021",
+      "image": "assets/p2-0.webp",
+      "imageAlt": "SQL output ranking five markets by net sales",
+      "finding": "India led the market ranking at $210.67M; Amazon represented 13.23% of total net sales.",
+      "recommendation": "Monitor customer concentration by market before establishing diversification targets.",
+      "method": "Produced 15 business reports with MySQL, CTEs, window functions and views for sales, customers, products and markets.",
+      "tools": [
+        "MySQL",
+        "CTEs",
+        "Window functions"
+      ],
+      "repository": "https://github.com/arpan-data/atliq-hardware-sql-business-analysis",
+      "outputs": [
+        {
+          "label": "Output 2",
+          "url": "assets/p2-1.webp"
+        },
+        {
+          "label": "Output 3",
+          "url": "assets/p2-2.webp"
+        },
+        {
+          "label": "Output 4",
+          "url": "assets/p2-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "case-04",
+      "category": "Python",
+      "title": "Hospitality analytics",
+      "domain": "Hospitality · Demand & revenue",
+      "kind": "Guided case study",
+      "featured": false,
+      "question": "What explains the occupancy gap between weekdays and weekends?",
+      "metric": "22.24 pp",
+      "metricLabel": "Weekend vs weekday occupancy gap",
+      "image": "assets/p3-0.webp",
+      "imageAlt": "Chart of weekday and weekend hotel occupancy",
+      "finding": "Weekend occupancy was 73.58% versus 51.34% on weekdays. Mumbai generated ₹66.86 crore in realized revenue.",
+      "recommendation": "Test weekday corporate packages against a control period and monitor room rates, occupancy and realized revenue.",
+      "method": "Cleaned and explored 134K+ hotel bookings from four Indian cities, May–July 2022, using Pandas and visualizations.",
+      "tools": [
+        "Pandas",
+        "Matplotlib",
+        "EDA"
+      ],
+      "repository": "https://github.com/arpan-data/AtliQ-Hospitality-Python-Analysis",
+      "outputs": [
+        {
+          "label": "Output 2",
+          "url": "assets/p3-1.webp"
+        },
+        {
+          "label": "Output 3",
+          "url": "assets/p3-2.webp"
+        },
+        {
+          "label": "Output 4",
+          "url": "assets/p3-3.webp"
+        },
+        {
+          "label": "Output 5",
+          "url": "assets/p3-4.webp"
+        }
+      ]
+    }
+  ],
+  "proof": [
+    {
+      "value": "15",
+      "label": "SQL business reports"
+    },
+    {
+      "value": "134K+",
+      "label": "Hotel bookings analyzed"
+    },
+    {
+      "value": "05",
+      "label": "Power BI business views"
+    }
+  ],
+  "research": {
+    "title": "Indian Equity Intelligence 360",
+    "description": "Exploring historical equity prices and sector performance through a self-directed financial analytics project.",
+    "phase": "Data collection & validation",
+    "note": "Results and visualizations will be published after validation."
+  },
+  "capabilities": [
+    {
+      "name": "SQL",
+      "description": "MySQL, joins, CTEs, window functions, views and stored procedures."
+    },
+    {
+      "name": "Power BI",
+      "description": "DAX, Power Query, star schemas, interactive reporting and KPI design."
+    },
+    {
+      "name": "Excel",
+      "description": "Power Pivot, Power Query, PivotTables, XLOOKUP and financial reporting."
+    },
+    {
+      "name": "Python",
+      "description": "Pandas, NumPy, Matplotlib, Seaborn, cleaning and exploratory analysis."
+    }
+  ],
+  "experience": [
+    {
+      "period": "2025–present",
+      "title": "Data analytics",
+      "description": "Four guided analytics case studies and independent equity analysis. Training through Codebasics."
+    },
+    {
+      "period": "2022–2025",
+      "title": "Career break & independent research",
+      "description": "Self-directed investing and financial markets research, not formal employment."
+    },
+    {
+      "period": "2019–2022",
+      "title": "Production Supervisor (Contract)",
+      "description": "SAIL–IISCO Steel Plant, Burnpur. Wire rod mill operations, production monitoring, quality and manpower coordination."
+    },
+    {
+      "period": "2022",
+      "title": "B.Tech, Mechanical Engineering",
+      "description": "NSHM Knowledge Campus, Durgapur · Lateral entry."
+    }
+  ],
+  "dataNote": "Data note: FY2021 Power BI and SQL net sales agree within rounding ($823.85M vs $823.84M). Excel reports $598.9M across 23 markets; SQL covers 27, including $3.17M in four additional markets. The remaining difference requires source-model reconciliation."
+}
