@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arpan Das — Data Analytics &amp; Business Intelligence</title>
@@ -22,9 +22,34 @@
 #about .about-left p{font-size:14px;line-height:1.6}
 @media(max-width:690px){#about .about{grid-template-columns:minmax(0,1fr);gap:24px}#about .about-left img{height:clamp(220px,65vw,300px)}}
 </style>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("arpan-theme")==="light"?"light":"dark"}catch(e){}</script><style id="premium-dark">
+:root[data-theme="dark"]{color-scheme:dark;--paper:#090f1c;--white:#111b2b;--ink:#f0f5fc;--muted:#aabbd0;--line:#2b3c52;--forest:#142337;--mint:#79e5cf;--ochre:#dfbf88;--header:#090f1ced;--surface:#142337;--visual:#152337;--frame:#0b1422;--frame-line:#34475e;--decision:#142d34;--decision-accent:#a2efdc;--highlight:#79e5cf;--metric:#79e5cf;--research:#142337;--research-line:#34475e;--hover:#22364d;--accent-ink:#090f1c;--button-hover:#a2efdc}
+[data-theme="dark"] body{background:radial-gradient(ellipse at 85% 0%,#19334b66,transparent 42rem),var(--paper)}
+[data-theme="dark"] header{background:var(--header)}
+[data-theme="dark"] .hero h1 em,[data-theme="dark"] .available,[data-theme="dark"] .metric strong{color:var(--mint)}
+[data-theme="dark"] .available:before{background:var(--mint);box-shadow:0 0 0 4px #79e5cf22}
+[data-theme="dark"] .identity,[data-theme="dark"] .portrait-panel,[data-theme="dark"] .contact{background:linear-gradient(145deg,#1a2c43,#111b2b);border:1px solid var(--line)}
+[data-theme="dark"] .case,[data-theme="dark"] .capability{background:var(--white);border-color:var(--line);box-shadow:0 12px 32px #0002}
+[data-theme="dark"] .case-visual,[data-theme="dark"] .case-grid .case[data-tool=Python] .case-visual{background:var(--visual)}
+[data-theme="dark"] .image-link{background:var(--frame);border-color:var(--frame-line)}
+[data-theme="dark"] .decision{background:var(--decision);border-left:2px solid var(--mint)}
+[data-theme="dark"] .decision>span{color:var(--decision-accent)}
+[data-theme="dark"] .about-left,[data-theme="dark"] .research{background:var(--surface);border-color:var(--line)}
+[data-theme="dark"] .research-status,[data-theme="dark"] .timeline{border-color:var(--line)}
+[data-theme="dark"] .timeline article:before{background:var(--mint);box-shadow:0 0 0 4px #79e5cf20}
+[data-theme="dark"] .workflow div{border-top-color:var(--mint)}
+[data-theme="dark"] .pill:hover,[data-theme="dark"] .filters button:hover{background:var(--hover)}
+[data-theme="dark"] .pill.primary,[data-theme="dark"] .filters button[aria-pressed=true]{background:var(--mint);color:var(--accent-ink);border-color:var(--mint)}
+[data-theme="dark"] .pill.primary:hover{background:var(--button-hover)}
+[data-theme="dark"] .skip:focus{background:var(--paper)}
+[data-theme="dark"] :focus-visible{outline-color:var(--mint)}
+.nav-actions{display:flex;align-items:center;gap:8px}.theme-toggle{display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px 13px;border:1px solid var(--line);border-radius:100px;background:transparent;color:var(--ink);font-size:12px;font-weight:700}.theme-toggle:hover{background:var(--hover,#e8ebe2)}#theme-icon{font-size:18px;line-height:1}
+.case-grid .case[data-tool=Python] .case-visual{justify-content:flex-start}
+@media(max-width:690px){.nav-actions{gap:5px}.nav-actions .pill,.theme-toggle{padding:7px 10px;font-size:11px}#theme-label{display:none}}
+</style>
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#main"><span class="mark">AD</span> Arpan Das</a><div class="navlinks"><a href="#work">Work</a><a href="#skills">Capabilities</a><a href="#about">About</a><a href="#contact">Contact</a></div><a class="pill" href="assets/resume.pdf" target="_blank" rel="noopener">Résumé ↗</a></nav></header>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#main"><span class="mark">AD</span> Arpan Das</a><div class="navlinks"><a href="#work">Work</a><a href="#skills">Capabilities</a><a href="#about">About</a><a href="#contact">Contact</a></div><div class="nav-actions"><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode"><span id="theme-icon" aria-hidden="true">☀</span><span id="theme-label">Light</span></button><a class="pill" href="assets/resume.pdf" target="_blank" rel="noopener">Résumé ↗</a></div></nav></header>
 <main class="wrap" id="main">
 <section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><div class="available">Open to analytics opportunities</div><h1 id="hero-title">Find the signal.<br><em>Make it useful.</em></h1><p class="intro">I’m Arpan, a data analytics professional in transition from manufacturing operations. I turn business questions into structured analysis using SQL, Power BI, Excel and Python.</p><div class="hero-actions"><a class="pill primary" href="#work">Explore my work ↓</a><a class="pill" href="assets/resume.pdf" target="_blank" rel="noopener">View résumé ↗</a></div><p class="hero-location">India · Open to relocation, hybrid and remote roles</p></div><aside class="identity" aria-label="About Arpan"><div class="photo-frame"><img src="assets/portrait.webp" alt="Professional portrait of Arpan Das" fetchpriority="high"><span>DATA × BUSINESS</span></div><div class="identity-bottom"><strong>Arpan Das.</strong><p>Data Analytics / Business Intelligence</p><div class="identity-links"><a href="https://github.com/arpan-data">GitHub ↗</a><a href="https://www.linkedin.com/in/arpan-das-785799379">LinkedIn ↗</a><a href="mailto:arpandata.ai@gmail.com">Email ↗</a></div></div></aside></section>
 <div class="proof" aria-label="Portfolio evidence"><div><strong>04</strong><span>Completed guided case studies</span></div><div><strong>15</strong><span>SQL business reports</span></div><div><strong>134K+</strong><span>Hotel bookings analyzed</span></div><div><strong>05</strong><span>Power BI business views</span></div></div>
@@ -38,4 +63,4 @@
 </main><footer><div class="wrap"><strong>AD / Arpan Das</strong><span>Data Analytics · Business Intelligence · India</span><a href="#main">Back to top ↑</a></div></footer>
 <script>
 document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{const tool=button.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let count=0;document.querySelectorAll('.case[data-tool]').forEach(card=>{card.hidden=tool!=='All'&&card.dataset.tool!==tool;if(!card.hidden)count++});document.getElementById('filter-status').textContent=tool==='All'?'Showing all '+count+' case studies':'Showing '+count+' '+tool+' case study'}));
-</script></body></html>
+</script><script>(function(){const r=document.documentElement,b=document.getElementById("theme-toggle");function apply(t){r.dataset.theme=t;const d=t==="dark";document.getElementById("theme-icon").textContent=d?"☀":"☾";document.getElementById("theme-label").textContent=d?"Light":"Dark";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=d?"#090f1c":"#f7f6f0"}apply(r.dataset.theme==="light"?"light":"dark");b.addEventListener("click",()=>{const t=r.dataset.theme==="dark"?"light":"dark";apply(t);try{localStorage.setItem("arpan-theme",t)}catch(e){}})})();</script></body></html>
